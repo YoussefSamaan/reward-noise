@@ -4,9 +4,10 @@ import csv
 import random
 from concurrent.futures import ProcessPoolExecutor
 
-import course_agents as course
 import gymnasium as gym
 import numpy as np
+
+import course_agents as course
 from reward_noise import encode
 
 conditions = {
@@ -62,7 +63,13 @@ def replay(args):
                     break
             returns.append(score)
         assert steps >= 3000
-        return (*args, len(seen), steps, np.mean(returns), np.mean(returns[-100:]))
+        return (
+            *args,
+            len(seen),
+            steps,
+            np.mean(returns),
+            np.mean(returns[-100:]),
+        ), returns
 
 
 if __name__ == "__main__":
@@ -72,6 +79,11 @@ if __name__ == "__main__":
         writer.writerow(
             ["agent", "seed", "condition", "pairs3000", "total", "mean", "last100"]
         )
-        for row in pool.map(replay, tasks):
-            writer.writerow(row)
-            out.flush()
+        with open("results/episodes.csv", "w") as f:
+            curves = csv.writer(f, lineterminator="\n")
+            curves.writerow(["agent", "seed", "condition", *range(1, 1001)])
+            for row, scores in pool.map(replay, tasks):
+                writer.writerow(row)
+                agent, seed, condition = row[:3]
+                if condition in ("clean", "normal10" if agent == "Q" else "normal1"):
+                    curves.writerow([agent, seed, condition, *scores])

@@ -25,6 +25,22 @@ Noise changes estimated action values, so it can change which action looks best 
 
 [All 240 runs](results/coverage.csv) · [Measurement code](exploration.py)
 
+## How did training change over time?
+
+![Average CartPole training return with and without Gaussian noise](results/learning.png)
+
+For the two Gaussian settings highlighted in our course report, Q-learning shows a larger gap than Expected SARSA. Each line averages ten seeded runs from the replay. We score each episode using the environment’s original reward, so a noise draw cannot directly inflate the score.
+
+![Learning curves with one sample standard deviation above and below the mean](results/spread.png)
+
+The shaded bands show how much the runs differ. We first average the last 50 episodes within each run, then calculate the sample standard deviation across ten seeds. At episode 1,000 the Q-learning averages were **17.4 ± 5.7 steps** with noise and **11.7 ± 3.5** without. Expected SARSA averaged **13.5 ± 4.5** with noise and **11.6 ± 3.4** without. The spread describes variability between runs, not uncertainty in the mean.
+
+![Last 100 episodes of each noisy run divided by the same seed’s baseline](results/seeds.png)
+
+Each row compares ten runs with their matched baselines. Only two of the 120 comparisons exceeded 3×. Each agent reuses the same ten baselines across six noise settings, so these comparisons are related. The large outliers help explain why judging an algorithm by its best run can be misleading.
+
+[Episode data for the four curves](results/episodes.csv) · [Build the charts](training_charts.py)
+
 ## Replaying the course experiment
 
 The [original agents](course_agents.py) use two overlapping tilings, step-based exploration decay, γ = 1 and a bootstrap term even on terminal transitions. I preserved those choices for a separate [seeded replay](replay.py) of seven conditions, 10 seeds and 1,000 episodes each. Coverage uses the same observer bins as above, independent of the agents’ internal tilings.
@@ -66,4 +82,5 @@ python reward_noise.py --episodes 200 --seeds 5 > results/cartpole.csv
 python exploration.py
 python replay.py
 python plot.py
+python training_charts.py
 ```
