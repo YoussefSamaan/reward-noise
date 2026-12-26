@@ -4,9 +4,19 @@
 
 [Original course report](research/writeup.pdf) · [Team notebook](research/original.ipynb)
 
-Our class project compared Q-learning, Expected SARSA, DQN and Double DQN on CartPole and Acrobot. This revisit isolates one question. If a tabular agent receives noisy feedback during training, how well does it balance the pole once the noise disappears?
+Our McGill project compared Q-learning, Expected SARSA, DQN and Double DQN on CartPole and Acrobot. I revisited the two tabular agents to ask whether noisy feedback changes what they try.
 
-## Did the agents explore more?
+## Early exploration in the coursework replay
+
+![Both agents visited more distinct state–action pairs with reward noise across all ten matched seeds](results/exploration.svg)
+
+Across 10 seeds, zero-mean Gaussian reward noise (σ = 10) raised average coverage from **105.6 to 244.9** distinct state–action pairs for Q-learning and **106.7 to 238.7** for Expected SARSA. Each run lasted 1,000 episodes. I counted only the first 3,000 steps so that longer episodes wouldn't give one agent more chances to visit new states.
+
+Adding noise cannot inflate this count directly. An agent has to try a new action in a state or reach a new state. CartPole gives feedback every step, so this comparison doesn't establish an effect in sparse-reward tasks.
+
+[Replay data](results/replay.csv) · [Rebuild the figure](plot_exploration.py)
+
+## Follow-up with 30 seeds and different training settings
 
 ![Paired differences in state-action coverage and clean return at three noise levels](results/coverage.svg)
 
