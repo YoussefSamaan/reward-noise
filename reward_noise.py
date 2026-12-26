@@ -23,7 +23,7 @@ def target(reward, future, terminated, algorithm, epsilon, gamma=0.99):
     return reward + gamma * value
 
 
-def train(seed, algorithm, sigma, episodes, eval_episodes=20):
+def train(seed, algorithm, sigma, episodes, eval_episodes=20, *, visits=None):
     env = gym.make("CartPole-v1")
     policy, noise = map(np.random.default_rng, np.random.SeedSequence(seed).spawn(2))
     q = np.zeros((12, 12, 12, 12, 2))
@@ -40,6 +40,8 @@ def train(seed, algorithm, sigma, episodes, eval_episodes=20):
                     if training and policy.random() < epsilon
                     else q[state].argmax()
                 )
+                if training and visits is not None:
+                    visits.append((state, int(action)))
                 obs, r, end, limit, _ = env.step(int(action))
                 score += r
                 nxt = encode(obs)

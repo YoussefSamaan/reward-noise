@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 460" width="800" height="460">
+<rect width="800" height="460" fill="#f8fafc" rx="16"/>
+<text x="30" y="42" font-family="Arial,sans-serif" font-size="26" fill="#172e46" font-weight="700" text-anchor="start">More coverage can come with worse balance</text>
+<text x="30" y="74" font-family="Arial,sans-serif" font-size="18" fill="#526880" font-weight="400" text-anchor="start">Change from clean training   /   30 paired seeds per estimate</text>
+<text x="245" y="120" font-family="Arial,sans-serif" font-size="19" fill="#172e46" font-weight="700" text-anchor="middle">Distinct state–action pairs</text>
+<path d="M105.0 140 L105.0 350" stroke="#dce4eb" stroke-width="1"/>
+<text x="105.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">-40</text>
+<path d="M175.0 140 L175.0 350" stroke="#dce4eb" stroke-width="1"/>
+<text x="175.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">-20</text>
+<path d="M245.0 140 L245.0 350" stroke="#526880" stroke-width="1"/>
+<text x="245.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">0</text>
+<path d="M315.0 140 L315.0 350" stroke="#dce4eb" stroke-width="1"/>
+<text x="315.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">20</text>
+<path d="M385.0 140 L385.0 350" stroke="#dce4eb" stroke-width="1"/>
+<text x="385.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">40</text>
+<text x="83" y="180" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="end">σ 1</text>
+<path d="M228.86943572515133 164 L339.2972309415153 164" stroke="#007468" stroke-width="3"/>
+<circle cx="284.0833333333333" cy="164" r="6" fill="#007468"/>
+<path d="M247.24293965813166 184 L368.0570603418683 184" stroke="#824484" stroke-width="3"/>
+<circle cx="307.65" cy="184" r="6" fill="#824484"/>
+<text x="83" y="250" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="end">σ 5</text>
+<path d="M251.06837982813366 234 L353.73162017186627 234" stroke="#007468" stroke-width="3"/>
+<circle cx="302.4" cy="234" r="6" fill="#007468"/>
+<path d="M276.32096037960946 254 L389.61237295372393 254" stroke="#824484" stroke-width="3"/>
+<circle cx="332.9666666666667" cy="254" r="6" fill="#824484"/>
+<text x="83" y="320" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="end">σ 10</text>
+<path d="M265.99124987045957 304 L379.4087501295404 304" stroke="#007468" stroke-width="3"/>
+<circle cx="322.7" cy="304" r="6" fill="#007468"/>
+<path d="M252.85954614400478 324 L365.9404538559952 324" stroke="#824484" stroke-width="3"/>
+<circle cx="309.4" cy="324" r="6" fill="#824484"/>
+<text x="630" y="120" font-family="Arial,sans-serif" font-size="19" fill="#172e46" font-weight="700" text-anchor="middle">Clean evaluation steps</text>
+<path d="M490.0 140 L490.0 350" stroke="#dce4eb" stroke-width="1"/>
+<text x="490.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">-40</text>
+<path d="M560.0 140 L560.0 350" stroke="#dce4eb" stroke-width="1"/>
+<text x="560.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">-20</text>
+<path d="M630.0 140 L630.0 350" stroke="#526880" stroke-width="1"/>
+<text x="630.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">0</text>
+<path d="M700.0 140 L700.0 350" stroke="#dce4eb" stroke-width="1"/>
+<text x="700.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">20</text>
+<path d="M770.0 140 L770.0 350" stroke="#dce4eb" stroke-width="1"/>
+<text x="770.0" y="372" font-family="Arial,sans-serif" font-size="15" fill="#526880" font-weight="400" text-anchor="middle">40</text>
+<text x="468" y="180" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="end">σ 1</text>
+<path d="M635.4996414836966 164 L713.4120251829701 164" stroke="#007468" stroke-width="3"/>
+<circle cx="674.4558333333333" cy="164" r="6" fill="#007468"/>
+<path d="M610.0334358533624 184 L692.3748974799709 184" stroke="#824484" stroke-width="3"/>
+<circle cx="651.2041666666667" cy="184" r="6" fill="#824484"/>
+<text x="468" y="250" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="end">σ 5</text>
+<path d="M553.5245821560771 234 L637.9687511772562 234" stroke="#007468" stroke-width="3"/>
+<circle cx="595.7466666666667" cy="234" r="6" fill="#007468"/>
+<path d="M518.3324454438206 254 L616.8108878895129 254" stroke="#824484" stroke-width="3"/>
+<circle cx="567.5716666666667" cy="254" r="6" fill="#824484"/>
+<text x="468" y="320" font-family="Arial,sans-serif" font-size="17" fill="#172e46" font-weight="600" text-anchor="end">σ 10</text>
+<path d="M521.8644187745151 304 L597.4355812254848 304" stroke="#007468" stroke-width="3"/>
+<circle cx="559.65" cy="304" r="6" fill="#007468"/>
+<path d="M503.9552806303505 324 L605.7197193696495 324" stroke="#824484" stroke-width="3"/>
+<circle cx="554.8375" cy="324" r="6" fill="#824484"/>
+<circle cx="35" cy="418" r="6" fill="#007468"/>
+<text x="48" y="424" font-family="Arial,sans-serif" font-size="17" fill="#007468" font-weight="600" text-anchor="start">Q-learning</text>
+<circle cx="190" cy="418" r="6" fill="#824484"/>
+<text x="203" y="424" font-family="Arial,sans-serif" font-size="17" fill="#824484" font-weight="600" text-anchor="start">Expected SARSA</text>
+<text x="392" y="424" font-family="Arial,sans-serif" font-size="17" fill="#526880" font-weight="400" text-anchor="start">Lines show 95% paired t intervals</text>
+</svg>
