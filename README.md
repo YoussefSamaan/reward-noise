@@ -4,7 +4,7 @@
 
 [Original course report](research/writeup.pdf) · [Team notebook](research/original.ipynb)
 
-Our McGill project compared Q-learning, Expected SARSA, DQN and Double DQN on CartPole and Acrobot. I revisited the two tabular agents to ask whether noisy feedback changes what they try.
+Our McGill project compared Q-learning, Expected SARSA, DQN and Double DQN on CartPole and Acrobot. In a separate CartPole experiment, I measured how many distinct state–action pairs the two tabular agents explored with and without reward noise.
 
 ## Early exploration in the coursework replay
 
